@@ -15,6 +15,24 @@
 </a>
 
 </div>
+## 🐍 Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</p>
+
+<!--
+## 🚀 Selected projects
+When you have something to show, uncomment and fill this in. Two or three lines
+beat a long list:
+
+- **[project-name](https://github.com/YOUR_USERNAME/project-name)** — one line on
+  what it does, the stack, and the result.
+-->
 
 ## 👋 About me
 
